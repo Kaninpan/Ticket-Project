@@ -1,5 +1,28 @@
 # 🎫 Ticket Project
 
+[![Java 17](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot 3.3.3](https://img.shields.io/badge/Spring_Boot-3.3.3-6DB33F?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Spring Web MVC](https://img.shields.io/badge/Spring-Web_MVC-6DB33F?logo=spring&logoColor=white)](https://spring.io/)
+[![Spring Data JPA](https://img.shields.io/badge/Spring-Data_JPA-6DB33F?logo=spring&logoColor=white)](https://spring.io/projects/spring-data-jpa)
+[![Spring Security](https://img.shields.io/badge/Spring-Security-6DB33F?logo=springsecurity&logoColor=white)](https://spring.io/projects/spring-security)
+[![Thymeleaf](https://img.shields.io/badge/Thymeleaf-3.1-005F0F?logo=thymeleaf&logoColor=white)](https://www.thymeleaf.org/)
+
+**Database, Frontend & Export**
+
+[![MariaDB](https://img.shields.io/badge/MariaDB-JDBC-003545?logo=mariadb&logoColor=white)](https://mariadb.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-Templates-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Styles-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Apache POI](https://img.shields.io/badge/Apache_POI-5.2.3-1B6AC6)](https://poi.apache.org/)
+
+**Build, Development & Testing**
+
+[![Maven](https://img.shields.io/badge/Apache_Maven-Build-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+[![Maven Wrapper](https://img.shields.io/badge/Maven-Wrapper-C71A36?logo=apachemaven&logoColor=white)](https://maven.apache.org/wrapper/)
+[![Spring Boot DevTools](https://img.shields.io/badge/Spring_Boot-DevTools-6DB33F?logo=springboot&logoColor=white)](https://docs.spring.io/spring-boot/reference/using/devtools.html)
+[![Spring Boot Test](https://img.shields.io/badge/Spring_Boot-Test-6DB33F?logo=springboot&logoColor=white)](https://docs.spring.io/spring-boot/reference/testing/index.html)
+[![Spring Security Test](https://img.shields.io/badge/Spring_Security-Test-6DB33F?logo=springsecurity&logoColor=white)](https://docs.spring.io/spring-security/reference/servlet/test/index.html)
+
 โปรเจกต์นี้คือระบบแจ้งปัญหาการใช้งานสำหรับฝ่าย IT พัฒนาด้วย Java และ Spring Boot โดยผู้ใช้สามารถสมัครสมาชิก, ล็อกอิน, แจ้งปัญหา, แนบรูปภาพ, และติดตามสถานะงานได้ ส่วนผู้ดูแลระบบสามารถจัดการรายการแจ้งปัญหา, จัดการผู้ใช้, ดูสรุปบน Dashboard และส่งออกข้อมูลเป็นไฟล์ Excel ได้
 
 ## 🛠️ เทคโนโลยีที่ใช้
